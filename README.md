@@ -1,3 +1,23 @@
 # Scientia
 
-Scientia is an Android based application for enhancing knowledge of an Individual using an Interactive Interface in which each question is scored. All questions are presented in the form of MCQs. Scientia offers questions in various different fields like Logical Reasoning, Verbal Reasoning, Quantitative Aptitude
+An Android quiz app for building knowledge through scored multiple-choice questions.
+
+## Overview
+
+Scientia presents questions in an interactive interface, scores every answer, and covers fields including:
+
+- Logical reasoning
+- Verbal reasoning
+- Quantitative aptitude
+
+## Tech stack
+
+Android (Java), Eclipse-era project layout (`src/`, `res/`, `AndroidManifest.xml`).
+
+## About
+
+One of my earliest Android projects, kept as-is for reference.
+
+---
+
+Built by [Anubhav Jindal](https://anubhavjindal.com). More projects at [anubhavjindal.com](https://anubhavjindal.com).
